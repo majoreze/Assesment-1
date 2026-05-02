@@ -4,8 +4,21 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Spaghetti Bolognese</title>
+    <link rel="stylesheet" href="Style.css">
 </head>
 <body>
+    <!-- Nav bar, flexbox & padding-->
+     <nav class='navbar'>
+    <a class='logo' href='/'>Welcome!</a>
+    <ul class='nav-links'>
+      <li><a href='index.html'>Home</a></li>
+      <li><a href='./index.html'>About</a></li>
+      <li><a href='https://www.nancybirtwhistle.co.uk/blogs/recipes/spaghetti-bolognese'>Contact Us</a>.</li>
+    </ul>
+  </nav>
+
+
+  <main style='padding: 32px;'>
     
     <!--Recipe name and short description-->
 
@@ -15,7 +28,7 @@
 
      <!--Display Image-->
 
-     <center>  <img src="./Assets/Images/Spag-Bol.jpeg" alt="Img Broken"></center>
+     <center> <div class="box"> <img src="./Assets/Images/Spag-Bol.jpeg" alt="Img Broken"></div></center>
 
      <p>There are so many recipes for this classic Italian sauce, each chef adding this or that to make it their own. 
         My recipe is simple, economical , has few ingredients but most of all has a rich deep flavour achieved by low slow cooking. 
@@ -75,7 +88,7 @@
 
 <li>3 rashers streaky bacon chopped (I use a pair of scissors to cut bacon)</li>
 
-<li>500g minced pork</li>
+<li>500g minced pork</li> 
 
 <li>500g minced beef</li>
 
@@ -115,7 +128,16 @@
 <!--External link to recipe source-->
 
 <p><h2><u>Recipe source</u></h2></p>
-<a href="https://www.nancybirtwhistle.co.uk/blogs/recipes/spaghetti-bolognese" target="_blank">Go to nancybirtwhistle.co.uk</a>
+<div class="card"><a href="https://www.nancybirtwhistle.co.uk/blogs/recipes/spaghetti-bolognese" target="_blank">Go to nancybirtwhistle.co.uk</a></div>
+
+<!--Downloading Image-->
+<p>
+<div class="card"><a href="./Assets/Images/Spag-Bol.jpeg" download>Download Image</a></div></p>
+
+<center><a href="https://www.nancybirtwhistle.co.uk/blogs/recipes/spaghetti-bolognese" target="_blank"><div class='box'>Contact Us</div></a></center>
+
+<a href='#'>Return to top</a>.</p>
+
 
 </body>
 </html>
